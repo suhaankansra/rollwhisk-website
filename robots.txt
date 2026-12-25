@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://suhaankansra.github.io/rollwhisk-website/sitemap.xml
